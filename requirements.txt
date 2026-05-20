@@ -1,0 +1,6 @@
+pydicom
+numpy
+pandas
+opencv-python
+matplotlib
+requests
